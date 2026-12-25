@@ -5,7 +5,7 @@ A client-side BepInEx plugin for **Lethal Company** that keeps the fun part of T
 - Plugin GUID: `best.tzp`
 - Target: Lethal Company **v81**, BepInEx **5.4.2100**
 - Config file: `BepInEx/config/best.tzp.cfg`
-- Companion plugin (Chinese config page): [`src/BestTZP_Chinese`](src/BestTZP_Chinese)
+- Companion plugin (Chinese config page): [`BestTZP_Chinese`](https://github.com/KOS-Yong/BestTZP/tree/main/src/BestTZP_Chinese)
 - Source code: <https://github.com/KOS-Yong/BestTZP>
 
 ## What it does
