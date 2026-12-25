@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BestTZPChinese;
 
-[BepInPlugin("best.tzp.chinese", "Best TZP Chinese", "1.0.1")]
+[BepInPlugin("best.tzp.chinese", "Best TZP Chinese", "1.1.0")]
 [BepInDependency("best.tzp", BepInDependency.DependencyFlags.SoftDependency)]
 [BepInDependency("ainavt.lc.lethalconfig", BepInDependency.DependencyFlags.SoftDependency)]
 public class Plugin : BaseUnityPlugin
@@ -18,7 +18,7 @@ public class Plugin : BaseUnityPlugin
 
 	public const string PluginName = "Best TZP Chinese";
 
-	public const string PluginVersion = "1.0.1";
+	public const string PluginVersion = "1.1.0";
 
 	internal const string TargetGuid = "best.tzp";
 

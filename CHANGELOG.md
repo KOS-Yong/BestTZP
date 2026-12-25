@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Documentation only: the README is now a single English document covering features, the full config table, installation and source attribution, and this changelog is English only. No gameplay, config or behaviour changes.
+
 ## 1.0.1
 
 - Filter handling now scales **only the TZP share** of `drunknessFilter.weight`: the plugin mirrors vanilla's own weight curve and subtracts just the part the drunkness curve contributed, so weight stacked on the same volume by other systems is preserved instead of being flattened together with the TZP blur.

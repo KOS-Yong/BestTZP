@@ -66,6 +66,6 @@ Drop the resulting `BestTZP.dll` into `BepInEx\plugins\BestTZP\` and `BestTZP_Ch
 
 ## Status
 
-Released as **1.0.1**. The source in this repository was reconstructed from the released 1.0.1 binaries (decompiled with ILSpy and cleaned up) so that it builds to the same behaviour; the code was originally written with AI assistance and reviewed line by line against LethalConfig 1.4.6 and the v81 game assemblies.
+Released as **1.1.0** (a documentation release: behaviour is identical to 1.0.1). The source in this repository was reconstructed from the released 1.0.1 binaries (decompiled with ILSpy and cleaned up) so that it builds to the same behaviour; the code was originally written with AI assistance and reviewed line by line against LethalConfig 1.4.6 and the v81 game assemblies.
 
 Feedback: QQ group **1135347402**.

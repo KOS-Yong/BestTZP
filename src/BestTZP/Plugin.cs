@@ -9,14 +9,14 @@ using UnityEngine;
 
 namespace BestTZP;
 
-[BepInPlugin("best.tzp", "Best TZP", "1.0.1")]
+[BepInPlugin("best.tzp", "Best TZP", "1.1.0")]
 public sealed class Plugin : BaseUnityPlugin
 {
 	public const string PluginGuid = "best.tzp";
 
 	public const string PluginName = "Best TZP";
 
-	public const string PluginVersion = "1.0.1";
+	public const string PluginVersion = "1.1.0";
 
 	internal static ManualLogSource? Log;
 

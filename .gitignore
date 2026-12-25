@@ -17,3 +17,6 @@ Directory.Build.props.user
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Local Thunderstore packages
+dist/
