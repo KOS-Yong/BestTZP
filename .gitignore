@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Local build overrides
+Directory.Build.props.user
+*.local.props
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
